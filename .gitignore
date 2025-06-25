@@ -1,0 +1,3 @@
+node_modules/
+smtp_secrets.sh
+email_recipients.json
